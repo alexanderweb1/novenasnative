@@ -22,6 +22,7 @@
 
     <!-- estilos css -->
     <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="css/normalize.css">
 
     <link rel="stylesheet" href="css/styles.css">
@@ -29,36 +30,8 @@
 </head>
 
 <body>
-    <header class="barra__nav">
-        <nav class="navbar navbar-expand-md navbar-light bg-light">
-            <div class="container">
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false"
-                    aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
-                    <a class="navbar-brand" href="#">Alex BT</a>
-                    <ul class="navbar-nav">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#inicio">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#novenas">Novenas</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#acerca-de">Acerca de</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contacto">Contacto</a>
-                        </li>
-                    </ul>
 
-                </div>
-            </div>
-        </nav>
-
-    </header>
+    <div id="navbar"></div>
 
     <main class="main">
 
@@ -162,7 +135,7 @@
         <!-- novenas -->
         <section id="novenas" class="novenas">
 
-            <h5 class="seccion-titulo">Novenas</h5>
+            <h2 class="seccion-titulo">Novenas</h2>
             <p class="seccion-parrafo-p">
                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus possimus dicta voluptatum nam
 
@@ -256,118 +229,20 @@
         </section>
     </main>
 
-    <!-- footer -->
 
-    <footer class="footer pt-5 bg-dark text-white text-center text-md-start">
-        <div class="container-fluid">
-            <div class="row p-4">
-                <div class="col-12 col-md-6 col-lg-3 footer__column">
-                    <h5 class="footer__title">Alexander BT</h5>
-                    <p class="footer__parrafo">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Blanditiis,
-                        eum.</p>
-                </div>
-                <div class="col-12 col-md-6 col-lg-3 footer__column">
-                    <h5 class="footer__title">Cursos</h5>
-                    <ul class="foter__list">
-                        <li class="footer__item">
-                            <a href="#" class="footer__link">
-                                Python desde Cero
-                            </a>
-                        </li>
-                        <li class="footer__item">
-                            <a href="#" class="footer__link">
-                                Html desde cero
-                            </a>
-                        </li>
-                        <li class="footer__item">
-                            <a href="#" class="footer__link">
-                                Css para Principiantes
-                            </a>
-                        </li>
-                    </ul>
-
-                </div>
-                <div class="col-12 col-md-6 col-lg-3 footer__column">
-                    <h5 class="footer__title">GitHuub</h5>
-                    <ul class="foter__list">
-                        <li class="footer__item">
-                            <a href="#" class="footer__link">
-                                App en python
-                            </a>
-                        </li>
-                        <li class="footer__item">
-                            <a href="#" class="footer__link">
-                                Web basica Html y Css
-                            </a>
-                        </li>
-                        <li class="footer__item">
-                            <a href="#" class="footer__link">
-                                App con Html, Css y Python
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-12 col-md-6 col-lg-3 footer__column">
-                    <h5 class="footer__title">Localidades</h5>
-                    <ul class="foter__list">
-                        <li class="footer__item footer__item--local">
-                            <i class="bi bi-house-fill pe-2"></i>
-                            Quilanga-Ecuador
-                        </li>
-                        <li class="footer__item footer__item--local">
-                            <i class="bi bi-telephone-fill pe-2"></i>
-                            072 688 546
-                        </li>
-                        <li class="footer__item footer__item--local">
-                            <i class="bi bi-phone-fill pe-2"></i>
-                            0939582109
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="row row__redes">
-                <div class="col-12 col-md-6 p-3">
-                    Para mas información puedes contactarme en mis redes Sociales
-                </div>
-                <div class="col-12 col-md-6 p-2">
-
-                    <div class="footer__list--redes">
-                        <a href="#" class="footer__item--redes">
-                            <i class="bi bi-facebook"></i>
-                        </a>
-                        <a href="#" class="footer__item--redes">
-                            <i class="bi bi-whatsapp"></i>
-                        </a>
-                        <a href="#" class="footer__item--redes">
-                            <i class="bi bi-telegram"></i>
-                        </a>
-                        <a href="#" class="footer__item--redes">
-                            <i class="bi bi-twitter"></i>
-                        </a>
-                        <a href="#" class="footer__item--redes">
-                            <i class="bi bi-youtube"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="row row__terminos bg-secondary text-center">
-                <div class="col-12 column__terminos">
-
-                    Creado por Alexander Briceño &copy; Terminos y condiciones reservados
-                </div>
-
-            </div>
-        </div>
-
-    </footer>
+    <div id="footer"></div>
 
     <!-- java scripts -->
-    <script src="/bootstrap/js/bootstrap.bundle.js"></script>
     <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
         crossorigin="anonymous"></script> -->
+    <script src="/bootstrap/js/bootstrap.bundle.js"></script>
+    <script src="/js/componentes.js"></script>
+    <script>
+        cargarComponente("navbar", "./componentes/navbar.html")
+        cargarComponente("footer", "/componentes/footer.html")
+    </script>
+
 </body>
 
 </html>

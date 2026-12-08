@@ -1,25 +1,35 @@
 :root {
+  /* Fuentes */
   --fuente-1: "Rubik Dirt", cursive;
   --fuente-2: "Source Sans Pro", sans-serif;
   --fuente-3: "Ubuntu", sans-serif;
-  --altura-navbar: 70px;
+
+  /* Colores */
   --fondo__titulo-p: aqua;
   --fondo__titulo-s: rgb(171, 182, 182);
   --fondo__parrafos: rgb(201, 239, 239);
+  --color__botones: gray;
+  --color__botones-hover: green;
+
+  /* Dimensiones */
+  --altura-navbar: 70px;
 }
 
-/* barra de navegacion */
+/* =========================
+   BARRA DE NAVEGACIÓN
+========================= */
+
 .barra__nav {
   position: fixed;
   z-index: 100;
+  top: 0;
   width: 100%;
-  margin-bottom: var(--altura-navbar);
 }
 
 .navbar {
   width: 100%;
-  background: linear-gradient(#efedf3, rgb(171, 172, 172));
   min-height: var(--altura-navbar);
+  background: linear-gradient(#efedf3, rgb(171, 172, 172));
 }
 
 .navbar-collapse {
@@ -28,12 +38,10 @@
 }
 
 .navbar-brand {
-  /* background: linear-gradient(#efedf3, lightblue); */
-  padding: 5px 10px;
+  padding: 5px 15px;
   border-radius: 20%;
   box-shadow: 0 0 10px 10px lightblue;
   font-weight: bold;
-  font-size: 25px;
 }
 
 .navbar-nav {
@@ -44,66 +52,75 @@
 }
 
 .nav-item {
-  padding: 5px 10px;
-  transition: all 400ms ease;
-  border-radius: 10px;
+  padding: 4px 10px;
+  border-radius: 5px;
+  background-image:
+    linear-gradient(#8b8a8a, #8b8a8a),
+    linear-gradient(#8b8a8a, #8b8a8a);
+
+  background-size: 0% 50%, 0% 50%;
+  background-position: left top, right bottom;
+  background-repeat: no-repeat;
+  font-weight: bold;
+  transition: background-size 0.7s ease-in-out;
 }
 
 .nav-item:hover {
-  background: linear-gradient(#efedf3, lightblue);
+  background-size: 100% 50%, 100% 50%;
 }
 
 .nav-link {
   font-weight: bold;
 }
 
-/* estilos generales */
+/* =========================
+   ESTILOS GENERALES
+========================= */
 
 section {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-content: center;
 }
 
 .seccion-titulo {
-  font-family: var(--fuente-1);
   padding: 40px;
-  text-align: center;
+  font-family: var(--fuente-1);
   font-size: 2.2rem;
+  text-align: center;
 }
 
 .seccion-parrafo-p {
-  font-family: var(--fuente-2);
   padding: 15px 40px;
+  font-family: var(--fuente-2);
   font-size: 1.2rem;
   text-align: center;
 }
 
 .seccion__parrafo--2 {
   padding: 10px 10px 20px;
-  font-size: 1.1rem;
   font-family: var(--fuente-3);
+  font-size: 1.1rem;
 }
 
-/* hero */
+/* =========================
+   HERO
+========================= */
 
 .hero {
   position: relative;
+  display: flex;
+  justify-content: flex-end;
   width: 100%;
   height: 600px;
-  display: flex;
-  justify-content: end;
 }
 
 .hero__principal {
   position: absolute;
-  transform: scale(-50% -50%);
-  background: linear-gradient(#fefeffe3, #b2b2b2a6);
-
   width: 100%;
-  border-radius: 60% 60% 0 0;
   padding: 15px;
+  border-radius: 60% 60% 0 0;
+  background: linear-gradient(#fefeffe3, #b2b2b2a6);
 }
 
 .hero__img {
@@ -112,13 +129,14 @@ section {
 }
 
 .hero__title {
-  font-family: var(--fuente-1);
   padding: 30px 0;
+  font-family: var(--fuente-1);
   font-size: 40px;
-  /* text-align: center; */
 }
 
-/* pasajes biblics */
+/* =========================
+   PASAJES BÍBLICOS
+========================= */
 
 .pasajes-biblicos {
   padding: 10px 2vh 2%;
@@ -142,23 +160,25 @@ section {
 }
 
 .container .carousel-img {
+  display: block;
   min-width: 150px;
   max-height: 150px;
-  object-fit: cover;
-  display: block;
-  border-radius: 50%;
   margin: 50px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .container .carousel-titulo {
-  font-weight: bold;
   padding-bottom: 20px;
+  font-weight: bold;
 }
 
-/* novenas */
+/* =========================
+   NOVENAS
+========================= */
+
 .novenas {
   padding: 10px 0 50px;
-
 }
 
 .novenas .container__novenas {
@@ -168,37 +188,36 @@ section {
 }
 
 .card__novena {
-  background-color: rgba(63, 208, 208, 0.2);
-  max-width: 500px;
   display: flex;
   justify-content: center;
-  align-content: center;
-  transition: all 400ms ease;
+  align-items: center;
   gap: 20px;
+  max-width: 500px;
+  background-color: rgba(63, 208, 208, 0.2);
+  transition: box-shadow 400ms ease, transform 400ms ease;
 }
 
 .card__novena:hover {
-  box-shadow: 0 0 15px 0px #00000099;
+  box-shadow: 0 0 15px #00000099;
   transform: translateY(-3px);
 }
 
 .card__img--dimensiones {
   max-width: 100%;
   max-height: 220px;
-  object-position: center center;
 }
 
 .card__contenedor {
-  padding: 20px 15px;
-  /* display: flex; */
+  display: flex;
   flex-direction: column;
   gap: 20px;
+  padding: 20px 15px;
 }
 
 .card__titulo {
   padding: 20px 0 5px;
-  font-weight: bold;
   color: rgb(30, 0, 255);
+  font-weight: bold;
 }
 
 .card__parrafo {
@@ -207,60 +226,94 @@ section {
 }
 
 .card__bottom {
-  /* display: block; */
-  background-color: #4214f8;
   max-width: 50%;
-  color: white;
-  padding: 10px;
   margin: 0 auto;
+  padding: 10px;
   border-radius: 10px;
-  text-decoration: none;
+  background-color: var(--color__botones);
+  color: white;
   font-weight: bold;
-  transition: all 400ms ease;
+  text-decoration: none;
+  transition: background-color 400ms ease, color 400ms ease;
 }
 
 .card__bottom:hover {
-  background-color: #c6c4e6;
+  background-color: var(--color__botones-hover);
   color: black;
 }
 
-/* sobre mi */
+/* =========================
+   SOBRE MÍ
+========================= */
+
 .sobre-mi {
-  color: aqua;
-  min-height: 450px;
-  text-align: center;
   display: flex;
   align-items: center;
+  min-height: 450px;
   padding: 20px 20px 70px;
+  color: aqua;
+  text-align: center;
 }
+
 
 .sobre-mi__contenedor {
   max-width: 700px;
   border: 2px dashed;
+  color: #fff;
+
+  animation: iluminar 10s ease-in-out infinite;
 }
 
-/* contacto */
+@keyframes iluminar {
+  0% {
+    border: 2px dashed yellow;
+    color: yellow;
+  }
+
+  25% {
+    border: 2px dashed red;
+    color: red;
+
+
+  }
+
+  50% {
+    border: 2px dashed blue;
+    color: blue;
+
+  }
+
+  75% {
+    border: 2px dashed green;
+    color: green;
+
+  }
+
+}
+
+/* =========================
+   CONTACTO
+========================= */
 
 .contacto {
-  background-color: #e9e2f8;
   width: 100%;
   min-height: 400px;
+  background-color: #e9e2f8;
 }
 
 .contacto .container {
-  padding: 15px;
   max-width: 1100px;
   min-height: 200px;
+  padding: 15px;
 }
 
 .container__blue {
-  background-color: blue;
-  border-radius: 10px;
-  color: white;
-  padding: 20px 10px;
-  /* margin-top: -5rem; */
   display: flex;
   align-items: center;
+  padding: 20px 10px;
+  border-radius: 10px;
+  background-color: blue;
+  color: white;
 }
 
 .row__container {
@@ -268,18 +321,19 @@ section {
 }
 
 .column__parrafo {
-  font-family: var(--fuente-3);
   padding-bottom: 15px;
+  font-family: var(--fuente-3);
 }
 
 .column__link {
   display: inline-block;
   padding: 1.2rem 2rem;
+  border: 2px solid white;
   border-radius: 50px;
   color: white;
-  border: 2px solid white;
   font-size: 1.1rem;
   text-decoration: none;
+  transition: background-color 400ms ease, color 400ms ease;
 }
 
 .column__link:hover {
@@ -292,10 +346,11 @@ section {
   font-size: 1.2rem;
 }
 
-/* dias de novena */
+/* =========================
+   DÍAS DE NOVENA
+========================= */
 
 .main__dias {
-  background: linear-gradient(#fafafa, lightblue);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -307,57 +362,50 @@ section {
 }
 
 .info__dias--titulo {
-  border-radius: 0 0 40% 40%;
+  font-family: var(--fuente-1);
+  font-size: 35px;
+  box-shadow: 2px 0px 5px 2px rgb(32, 39, 132);
+  border-radius: 0px 0px 5px 5px;
+  padding: 10px;
 }
 
 .bottom__dias {
-  position: relative;
-  background-color: #0730ff;
-  bottom: 0;
-  padding: 15px;
-  display: flex;
-  justify-content: center;
-  border-radius: 40% 40% 0 0;
+  margin: 30px 0;
 }
 
 .boton__dias--atras {
-  padding: 1rem 2rem;
-  background-color: #cdcde6a9;
-  font-weight: bold;
-  font-size: 19px;
   margin: 12px;
-  box-shadow: 0 0 15px 6px #0000ffa9;
-  transition: all 0.7s ease;
+  padding: 5px 15px;
+  border-radius: 5px;
+  background-color: #140cb9a9;
+  font-size: 19px;
+  font-weight: bold;
+  color: black;
+  transition: background-color 700ms ease, box-shadow 700ms ease;
 }
 
-.boton__atras:hover {
-  background: #15dc1f;
-  box-shadow: 0 0 15px 6px #15dc1f;
+.boton__dias--atras:hover {
+  background-color: #15dc1f;
+  box-shadow: 0 0 15px 6px #149f1b;
 }
 
-.info__dias--titulo {
-  font-family: var(--fuente-1);
-  font-size: 35px;
-}
-
-.dias__columna {
-  padding: 12px 0;
-  /* max-width: 500px; */
-}
+/* =========================
+   PROYECTOS / NOVENAS
+========================= */
 
 .proyecto {
   position: relative;
-  background-color: rgb(35, 13, 13);
   display: flex;
   justify-content: center;
   align-items: center;
-  transition: all 0.7s ease;
   width: 100%;
+  margin-top: 25px;
+  background-color: rgb(35, 13, 13);
+  transition: opacity 700ms ease;
 }
 
 .proyecto__img {
   max-width: 100%;
-  /* max-height: 400px; */
 }
 
 .proyecto__img:hover {
@@ -366,21 +414,23 @@ section {
 
 .card__overlay {
   position: absolute;
+  padding: 0;
   text-align: center;
   opacity: 1;
-  transition: all 0.7s ease;
-  padding: 0;
+  transition: opacity 700ms ease;
 }
 
 .proyecto:hover .card__overlay {
   opacity: 0;
 }
 
-.card__titulo {
+.proyecto .card__titulo {
   padding: 0;
 }
 
-/* contenido de los dias */
+/* =========================
+   CONTENIDO DE LOS DÍAS
+========================= */
 
 .titulo__principal--dia {
   border-radius: 0 0 200px 200px;
@@ -391,50 +441,50 @@ section {
   flex-direction: column;
   align-items: center;
   gap: 12px;
-  text-align: justify;
   padding: 30px 10px;
+  text-align: justify;
 }
 
 .leido {
   opacity: 0.6;
-  /* Hace que se vea más apagado */
   filter: grayscale(100%);
-  /* Lo pone en blanco y negro */
 }
 
 .text__lecturas--dia {
-  background-color: var(--fondo__parrafos);
-  border-radius: 10px 10px 0 0;
+  width: 100%;
   max-width: 900px;
+  border-radius: 10px 10px 0 0;
+  background-color: var(--fondo__parrafos);
   text-align: justify;
 }
 
 .text__titulo--dia {
-  background-color: var(--fondo__titulo-s);
+  max-width: 100%;
   padding: 5px 0;
   border-radius: 10px 10px 0 0;
-  text-align: center;
+  background-color: var(--fondo__titulo-s);
   font-weight: bold;
-  max-width: 100%;
+  text-align: center;
 }
 
 .text__parrafos--dia {
-  max-width: 900px;
   padding: 10px;
   background-color: var(--fondo__parrafos);
 }
 
+/* =========================
+   FOOTER
+========================= */
 
-
-/* footer */
 .footer__column {
   padding-right: 10px;
 }
 
 .footer__title {
-  color: aqua;
+  display: inline-block;
   padding: 12px 0 20px;
   border-bottom: 2px solid;
+  color: aqua;
 }
 
 .foter__list {
@@ -444,36 +494,35 @@ section {
 }
 
 .footer__item::after {
-  content: " ";
-  height: 4px;
+  display: block;
   width: 0;
-  color: white;
-  transition: all 400ms ease;
+  height: 4px;
+  background-color: white;
+  content: "";
+  transition: width 400ms ease;
 }
 
-.footer__item::after:hover {
+.footer__item:hover::after {
   width: 100%;
 }
 
 .row__redes {
-  padding: 40px 10px;
-  /* border-top: 2px solid aqua; */
-
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 40px 10px;
 }
 
 .footer__list--redes {
   display: flex;
-  gap: 15px;
   justify-content: center;
+  gap: 15px;
 }
 
 .footer__item--redes {
-  font-size: 25px;
-  transition: all 400ms ease;
   color: white;
+  font-size: 25px;
+  transition: transform 400ms ease;
 }
 
 .footer__item--redes:hover {
@@ -484,7 +533,8 @@ section {
   text-decoration: none;
 }
 
-/* colres de iconos redes */
+/* Colores de iconos de redes */
+
 .bi-facebook:hover {
   color: #0730ff;
 }
@@ -509,12 +559,12 @@ section {
   padding: 20px 10px;
 }
 
+/* =========================
+   RESPONSIVE
+========================= */
+
 @media screen and (max-width: 768px) {
   .navbar-brand {
     display: none;
-  }
-
-  .footer__title {
-    display: inline-block;
   }
 }
